@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 0.1.5
+
+- Turkish, Polish and Czech: 11,728 lines each, up from 7,116 (about 44 % of the game). New: the ground screen, the ship, craft, research and recruiting panels, the vehicle deck, and the colony panels with their reports, raids, sieges, occupation and governor messages.
+- Seven windows that load on demand are now translated too, among them the vehicle deck, recruiting, the council and the battle bar. They were missed before.
+- Fixed: stray spaces at the start or end of lines that change with a number.
+
 ## 0.1.4
 
 After reports from Turkish players that menus and pop-ups were still English.

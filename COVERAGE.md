@@ -1,6 +1,6 @@
 # Coverage
 
-Counted against game build `0.1.0+20261223.0142.2f8a060a`, which has 26215 lines of English text. A line not listed as translated shows in English.
+Counted against game build `0.1.0+20261223.0142.2f8a060a`, which has 26,472 lines of English text (257 of them load only when their window opens). A line not listed as translated shows in English.
 
 ## German, Spanish, French, Portuguese (Brazil), Russian, Chinese (Simplified)
 
@@ -14,13 +14,13 @@ This mod did not check or change the game's own translations.
 
 ## Turkish, Polish, Czech (starter)
 
-7,116 of 26215 lines, about 27 %. The three languages cover the same lines.
+11,728 of 26,472 lines, about 44 %. The three languages cover the same lines.
 
 | Area | Translated | Lines | Share |
 |---|---|---|---|
 | Main menu, pause menu, new campaign, co-op, loading | 646 | 646 | 100 % |
 | Campaign scenarios and backstories | 185 | 185 | 100 % |
-| Settings and audio | 354 | 355 | 99 % |
+| Settings and audio | 354 | 354 | 100 % |
 | Mods screen | 160 | 160 | 100 % |
 | Controls table and key hints | 322 | 322 | 100 % |
 | Tutorials | 430 | 430 | 100 % |
@@ -28,12 +28,12 @@ This mod did not check or change the game's own translations.
 | Achievements and milestones | 166 | 166 | 100 % |
 | Spoken lines: all Dropnaut and radio lines are done; enemy and militia lines mostly are not | 210 | 589 | 35 % |
 | Building names | 320 | 320 | 100 % |
-| Ground screen | 519 | 978 | 53 % |
-| Ship, craft and research | 497 | 1273 | 39 % |
-| Galaxy and planet screens | 577 | 1069 | 53 % |
-| Everything else (events, dialogue, contracts, Codex, item text, rarer screens) | 2395 | 19387 | 12 % |
+| Ground screen | 1029 | 1030 | 99 % |
+| Ship, craft, recruiting and research | 1560 | 1563 | 99 % |
+| Galaxy and planet screens | 578 | 1069 | 54 % |
+| Everything else (colony panels are done; events, dialogue, contracts, Codex, item text and rarer screens mostly are not) | 5433 | 19302 | 28 % |
 
-Done first: every menu, the pop-ups at the start of a campaign, the tutorials and tips, and the first Ship, Galaxy, Planet and ground screens. Later in a campaign you will see more English, for example in events, dialogue, contracts and the Codex.
+Done: every menu, the pop-ups at the start of a campaign, the tutorials and tips, and the ship, ground and colony screens. Still mostly English: events, dialogue, contracts, diplomacy, the galaxy map, recruit life stories and the Codex. A few words, such as recruit trait names and "Labs and bridge", are written straight into the game code, so no language file can change them.
 
 ## Voices
 
