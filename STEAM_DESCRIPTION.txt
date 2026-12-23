@@ -1,9 +1,13 @@
-DROPNAUTS TRANSLATED
+DROPNAUTS TRANSLATED - A DROPNAUTS MOD
+Pick your language. Hear your Dropnauts speak it.
+
 Choose your language at the main menu. The text, the Dropnauts and the radio switch at once.
 
-LANGUAGES
-- German, Spanish, French, Portuguese (Brazil), Russian, Chinese (Simplified): the game's own translation with its missing lines filled in, plus Dropnaut and radio voices.
-- Turkish, Polish, Czech: STARTER versions, about 10 % of the text. Main menu, new campaign, settings, controls, building names, much of the main screens, and all Dropnaut and radio lines with voices. The rest is still English.
+WHAT YOU GET
+- A language menu that opens at the main menu, and a Language button to change it later.
+- German, Spanish, French, Portuguese (Brazil), Russian and Chinese (Simplified): the game's own translation with missing lines filled in, plus Dropnaut and radio voices.
+- Turkish, Polish and Czech: STARTER versions, about 10 % of the text. Main menu, new campaign, settings, controls, building names, much of the main screens, and all Dropnaut and radio lines with voices. The rest is still English.
+- Your choice is remembered. You can switch the voices off and keep the text.
 
 PLEASE NOTE
 The translations are machine-made and have not been checked by native speakers. The voices are computer voices. If you see a mistake, tell me the right wording and I will fix it.
@@ -14,13 +18,16 @@ HOW TO INSTALL
 3. Press Reload mods, or restart the game.
 
 GOOD TO KNOW
-- The Language button in the main menu opens the menu again. Choose English to go back.
-- You can switch the translated voices off and keep the text.
+- Choose English in the language menu to go back.
 - No gameplay changes. It does not touch your saves.
 - Co-op: both players need this mod in the same version, with Run code allowed on both sides or on neither.
+- Still in English: signs painted on 3D objects, the Kestrel Gunner mini-game, and the voices of guides, colonists, militia and enemies.
 
-STILL IN ENGLISH
-Signs painted on 3D objects, the Kestrel Gunner mini-game, and the voices of guides, colonists, militia and enemies.
+SOURCE CODE AND LICENCE
+https://github.com/xMortalFollyx/DROPNAUTS-Translated
+Code and text: MIT. The voice clips have their own licences, listed in CREDITS.md. The Turkish voice clips are for non-commercial use only. The MortalFollyGaming character belongs to xMortalFollyx.
 
-FOR THE DEVELOPERS
-The files come with explanations and data in the game's own format. You are welcome to use them. Voice licences are in CREDITS.md; the Turkish voice clips are for non-commercial use only.
+THE BASTION COMMUNITY
+https://thebastion.tv/
+
+Unofficial fan mod. DROPNAUTS belongs to KAL Foundry, who did not make or endorse this mod.

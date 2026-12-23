@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 0.1.2
+
+- An invitation to translators, in English and all nine languages (TRANSLATORS.md).
+- New Steam description. Nothing changes in the game.
+
 ## 0.1.1
 
 - New thumbnail with MortalFollyGaming, the easter-egg colonist from The Bastion.

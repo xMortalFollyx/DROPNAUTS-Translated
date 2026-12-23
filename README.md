@@ -6,6 +6,12 @@ A language mod for DROPNAUTS. Pick your language at the main menu; the text, the
 
 **The translations are machine-made and have not been checked by native speakers. The voices are computer voices.** Corrections are very welcome: open an issue or a pull request.
 
+## Translators wanted
+
+I made this mod because I want to help everyone who loves DROPNAUTS, whatever language they speak. It is only a starting point. If one of these is your language, please pick it up and make it your own: fix a few lines, finish the translation, or release your own version. You don't need to ask me first.
+
+**[How to start, with an invitation in all nine languages](TRANSLATORS.md)**
+
 ## Languages
 
 | Language | Text | Dropnaut and radio voices |
