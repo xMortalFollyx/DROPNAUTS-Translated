@@ -310,9 +310,17 @@ function installMenu(api) {
       button?.remove();
       button = settings.cloneNode(true);
       button.id = 'tr-menu'; button.removeAttribute('data-act');
-      const number = button.querySelector('i'); if (number) { number.textContent = '文'; number.style.minWidth = '1.2em'; }  // as wide as the digits, so the labels line up
       button.addEventListener('click', e => { e.stopPropagation(); openPicker(api); });
       settings.after(button);
+    }
+    // Number the menu again: Language comes after Settings, and every button below moves up by one.
+    // The numbers are only decoration. This runs again after each rebuild and changes nothing when they are right.
+    let n = parseInt(settings.querySelector('i')?.textContent, 10);
+    for (let b = button; n && b; b = b.nextElementSibling) {
+      const number = b.matches('button.m-btn') && b.querySelector('i');
+      if (!number) continue;
+      const text = String(++n).padStart(2, '0');
+      if (number.textContent !== text) number.textContent = text;
     }
     const label = button.querySelector('span');
     if (label && label.textContent !== words.menu) label.textContent = words.menu;

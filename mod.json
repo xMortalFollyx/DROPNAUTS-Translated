@@ -1,7 +1,7 @@
 {
   "id": "translated.mod",
   "name": "DROPNAUTS Translated",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "author": "xMortalFollyx",
   "description": "Choose your language at the main menu. Fills the gaps in the game's own German, Spanish, French, Brazilian Portuguese, Russian and Simplified Chinese, adds starter versions of Turkish, Polish and Czech (main screens, controls and radio), and gives the Dropnauts and the radio computer voices in all nine. Machine translated: corrections are welcome. No gameplay changes.",
   "script": "main.js",

@@ -2,6 +2,10 @@
 
 Newest first.
 
+## 0.1.3
+
+- The Language button now has a number like the rest of the main menu, and the buttons below it count on from there.
+
 ## 0.1.2
 
 - An invitation to translators, in English and all nine languages (TRANSLATORS.md).
