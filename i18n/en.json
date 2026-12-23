@@ -1,0 +1,6 @@
+{
+ "//1": "The game says voices stay in English. With this mod they do not, so this one line is replaced.",
+ "//2": "Machine translated, not reviewed by a native speaker. Corrections welcome.",
+ "//3": "Format: \"key\": \"text\", or \"key\": {\"one\": ..., \"other\": ...} where the game picks a plural form by {n}. Keep every {placeholder} and HTML tag exactly as it is. Keys starting with // are notes; the game skips them.",
+ "set.gameplay.language.desc": "With DROPNAUTS Translated, the Dropnauts and the radio speak this language too (computer voices)."
+}

@@ -1,0 +1,26 @@
+DROPNAUTS TRANSLATED
+Choose your language at the main menu. The text, the Dropnauts and the radio switch at once.
+
+LANGUAGES
+- German, Spanish, French, Portuguese (Brazil), Russian, Chinese (Simplified): the game's own translation with its missing lines filled in, plus Dropnaut and radio voices.
+- Turkish, Polish, Czech: STARTER versions, about 10 % of the text. Main menu, new campaign, settings, controls, building names, much of the main screens, and all Dropnaut and radio lines with voices. The rest is still English.
+
+PLEASE NOTE
+The translations are machine-made and have not been checked by native speakers. The voices are computer voices. If you see a mistake, tell me the right wording and I will fix it.
+
+HOW TO INSTALL
+1. Subscribe, then open Main menu > Mods.
+2. Turn on DROPNAUTS Translated and allow Run code. The language menu and the voices need it.
+3. Press Reload mods, or restart the game.
+
+GOOD TO KNOW
+- The Language button in the main menu opens the menu again. Choose English to go back.
+- You can switch the translated voices off and keep the text.
+- No gameplay changes. It does not touch your saves.
+- Co-op: both players need this mod in the same version, with Run code allowed on both sides or on neither.
+
+STILL IN ENGLISH
+Signs painted on 3D objects, the Kestrel Gunner mini-game, and the voices of guides, colonists, militia and enemies.
+
+FOR THE DEVELOPERS
+The files come with explanations and data in the game's own format. You are welcome to use them. Voice licences are in CREDITS.md; the Turkish voice clips are for non-commercial use only.
