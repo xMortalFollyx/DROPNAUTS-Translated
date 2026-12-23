@@ -17,7 +17,7 @@ I made this mod because I want to help everyone who loves DROPNAUTS, whatever la
 | Language | Text | Dropnaut and radio voices |
 |---|---|---|
 | German, Spanish, French, Portuguese (Brazil), Russian, Chinese (Simplified) | The game's own translation, plus the lines it was missing | Yes |
-| Turkish, Polish, Czech | Starter: about 10 % of all lines. Main menu, new campaign, settings, controls, Mods screen, building names, much of the ship, map and ground screens, and all Dropnaut and radio lines. The rest is still English. | Yes |
+| Turkish, Polish, Czech | About 27 % of all lines. Every menu, new campaign and its opening pop-ups, tutorials, tips, settings, controls, achievements, building names, much of the ship, map and ground screens, and all Dropnaut and radio lines. The rest is still English. | Yes |
 
 Details are in [COVERAGE.md](COVERAGE.md).
 
@@ -29,7 +29,7 @@ Details are in [COVERAGE.md](COVERAGE.md).
 
 The language menu opens by itself the first time. Later, use the **Language** button in the main menu.
 
-Without **Run code** the added text still works (choose the language in Settings > Interface > Language), but there is no language menu, no translated voices, and Turkish, Polish and Czech go back to English at every start.
+Without **Run code** the added text still works (choose the language in Settings > Interface > Language), but there is no language menu, no translated voices, and Turkish, Polish and Czech go back to English at every start **and every time you begin a new campaign**. If your game turns English after New Campaign, this is why: allow **Run code** for this mod.
 
 ## Good to know
 

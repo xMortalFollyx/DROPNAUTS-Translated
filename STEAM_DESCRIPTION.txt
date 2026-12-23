@@ -1,33 +1,51 @@
-DROPNAUTS TRANSLATED - A DROPNAUTS MOD
-Pick your language. Hear your Dropnauts speak it.
+[h1]DROPNAUTS TRANSLATED[/h1]
+[b]Pick your language. Hear your Dropnauts speak it.[/b]
 
 Choose your language at the main menu. The text, the Dropnauts and the radio switch at once.
 
-WHAT YOU GET
-- A language menu that opens at the main menu, and a Language button to change it later.
-- German, Spanish, French, Portuguese (Brazil), Russian and Chinese (Simplified): the game's own translation with missing lines filled in, plus Dropnaut and radio voices.
-- Turkish, Polish and Czech: STARTER versions, about 10 % of the text. Main menu, new campaign, settings, controls, building names, much of the main screens, and all Dropnaut and radio lines with voices. The rest is still English.
-- Your choice is remembered. You can switch the voices off and keep the text.
+[i]Deutsch · Español · Français · Português (Brasil) · Русский · 简体中文 · Türkçe · Polski · Čeština[/i]
 
-PLEASE NOTE
-The translations are machine-made and have not been checked by native speakers. The voices are computer voices. If you see a mistake, tell me the right wording and I will fix it.
+[hr][/hr]
+[h2]Translators wanted[/h2]
+I made this mod for one reason: [b]I want to help everyone who loves DROPNAUTS, whatever language they speak.[/b]
 
-HOW TO INSTALL
-1. Subscribe, then open Main menu > Mods.
-2. Turn on DROPNAUTS Translated and allow Run code. The language menu and the voices need it.
-3. Press Reload mods, or restart the game.
+It is only a starting point. If this is your language, please pick it up and make it your own. Fix a few lines, finish the translation, or release your own version. You don't need to ask me first.
 
-GOOD TO KNOW
-- Choose English in the language menu to go back.
-- No gameplay changes. It does not touch your saves.
-- Co-op: both players need this mod in the same version, with Run code allowed on both sides or on neither.
-- Still in English: signs painted on 3D objects, the Kestrel Gunner mini-game, and the voices of guides, colonists, militia and enemies.
+[url=https://github.com/xMortalFollyx/DROPNAUTS-Translated/blob/main/TRANSLATORS.md]How to start, with an invitation in all nine languages[/url]
 
-SOURCE CODE AND LICENCE
-https://github.com/xMortalFollyx/DROPNAUTS-Translated
+[hr][/hr]
+[h2]What you get[/h2]
+[list]
+[*][b]A language menu[/b] that opens at the main menu, and a [b]Language[/b] button to change it later.
+[*][b]German, Spanish, French, Portuguese (Brazil), Russian and Chinese (Simplified):[/b] the game's own translation with missing lines filled in, plus Dropnaut and radio voices.
+[*][b]Turkish, Polish and Czech (in progress):[/b] about 27% of the text. All menus, new campaign and its opening pop-ups, tutorials, tips, settings, controls, building names, much of the main screens, and all Dropnaut and radio lines with voices. The rest is still English.
+[*][b]Your choice is remembered.[/b] You can switch the voices off and keep the text.
+[/list]
+
+[h2]Please note[/h2]
+The translations are [b]machine-made[/b] and have not been checked by native speakers. The voices are [b]computer voices[/b]. If you see a mistake, tell me the right wording and I will fix it.
+
+[h2]How to install[/h2]
+[olist]
+[*]Subscribe, then open [b]Main menu > Mods[/b].
+[*]Turn on [b]DROPNAUTS Translated[/b] and allow [b]Run code[/b]. The language menu and the voices need it. [b]Turkish, Polish and Czech also need it to stay on:[/b] without it, the game goes back to English when you start a new campaign.
+[*]Press [b]Reload mods[/b], or restart the game.
+[/olist]
+
+[h2]Good to know[/h2]
+[list]
+[*]Choose English in the language menu to go back.
+[*]No gameplay changes. It does not touch your saves.
+[*][b]Co-op:[/b] both players need this mod in the same version, with Run code allowed on both sides or on neither.
+[*][b]Still in English:[/b] signs painted on 3D objects, the Kestrel Gunner mini-game, and the voices of guides, colonists, militia and enemies.
+[/list]
+
+[h2]Source code and licence[/h2]
+[url=https://github.com/xMortalFollyx/DROPNAUTS-Translated]DROPNAUTS Translated on GitHub[/url]
 Code and text: MIT. The voice clips have their own licences, listed in CREDITS.md. The Turkish voice clips are for non-commercial use only. The MortalFollyGaming character belongs to xMortalFollyx.
 
-THE BASTION COMMUNITY
-https://thebastion.tv/
+[h2]The Bastion community[/h2]
+[url=https://thebastion.tv/]thebastion.tv[/url]
 
-Unofficial fan mod. DROPNAUTS belongs to KAL Foundry, who did not make or endorse this mod.
+[hr][/hr]
+[i]Unofficial fan mod. DROPNAUTS belongs to KAL Foundry, who did not make or endorse this mod.[/i]

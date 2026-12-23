@@ -14,22 +14,26 @@ This mod did not check or change the game's own translations.
 
 ## Turkish, Polish, Czech (starter)
 
-2,671 of 26215 lines, about 10 %. The three languages cover the same lines.
+7,116 of 26215 lines, about 27 %. The three languages cover the same lines.
 
 | Area | Translated | Lines | Share |
 |---|---|---|---|
-| Main menu, new campaign, co-op lobby, loading | 407 | 587 | 69 % |
-| Settings and audio | 347 | 355 | 98 % |
+| Main menu, pause menu, new campaign, co-op, loading | 646 | 646 | 100 % |
+| Campaign scenarios and backstories | 185 | 185 | 100 % |
+| Settings and audio | 354 | 355 | 99 % |
 | Mods screen | 160 | 160 | 100 % |
-| Controls table and key hints | 184 | 322 | 57 % |
-| Achievements | 79 | 100 | 79 % |
-| Spoken lines: all Dropnaut and radio lines are done; enemy and militia lines are not | 188 | 589 | 32 % |
+| Controls table and key hints | 322 | 322 | 100 % |
+| Tutorials | 430 | 430 | 100 % |
+| Tips and first-campaign guide | 335 | 335 | 100 % |
+| Achievements and milestones | 166 | 166 | 100 % |
+| Spoken lines: all Dropnaut and radio lines are done; enemy and militia lines mostly are not | 210 | 589 | 35 % |
 | Building names | 320 | 320 | 100 % |
-| Tutorials | 41 | 430 | 10 % |
-| Campaign scenarios | 35 | 145 | 24 % |
-| Everything else (events, dialogue, contracts, Codex, item text, rarer screens) | 910 | 23207 | 4 % |
+| Ground screen | 519 | 978 | 53 % |
+| Ship, craft and research | 497 | 1273 | 39 % |
+| Galaxy and planet screens | 577 | 1069 | 53 % |
+| Everything else (events, dialogue, contracts, Codex, item text, rarer screens) | 2395 | 19387 | 12 % |
 
-The lines were chosen by walking through the first screens of the game and noting every line shown: all main menu screens, new campaign, the Ship, Galaxy and Planet screens, a first drop, and the ground screen with its build menu. Later in a campaign you will see more English.
+Done first: every menu, the pop-ups at the start of a campaign, the tutorials and tips, and the first Ship, Galaxy, Planet and ground screens. Later in a campaign you will see more English, for example in events, dialogue, contracts and the Codex.
 
 ## Voices
 

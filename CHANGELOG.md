@@ -2,6 +2,14 @@
 
 Newest first.
 
+## 0.1.4
+
+After reports from Turkish players that menus and pop-ups were still English.
+
+- Turkish, Polish and Czech: 7,116 lines each, up from 2,671 (about 27 % of the game). New: the opening pop-ups of a campaign, backstories and their tooltips, all tutorials and tips, the pause menu, co-op, achievements, milestones, the full controls list, and many ship, map and ground panels.
+- The language is held more firmly while a new campaign loads.
+- Settings and README now say what to do if a new campaign turns English: allow Run code for this mod.
+
 ## 0.1.3
 
 - The Language button now has a number like the rest of the main menu, and the buttons below it count on from there.
