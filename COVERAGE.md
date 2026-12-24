@@ -14,7 +14,7 @@ This mod did not check or change the game's own translations.
 
 ## Turkish, Polish, Czech (starter)
 
-13,740 of 26,478 lines, about 52 %. The three languages cover the same lines.
+15,464 of 26,478 lines, about 58 %. The three languages cover the same lines.
 
 | Area | Translated | Lines | Share |
 |---|---|---|---|
@@ -30,10 +30,10 @@ This mod did not check or change the game's own translations.
 | Building names | 320 | 320 | 100 % |
 | Ground screen | 1029 | 1030 | 99 % |
 | Ship, craft, recruiting and research | 1560 | 1563 | 99 % |
-| Galaxy and planet screens | 578 | 1069 | 54 % |
-| Everything else (colony panels, events, the Feed, dialogue, villages, travellers and campaign endings are done; contracts, diplomacy, Codex, item text and rarer screens mostly are not) | 7066 | 19308 | 37 % |
+| Galaxy and planet screens | 650 | 1069 | 61 % |
+| Everything else (colony panels, events, the Feed, dialogue, villages, travellers and campaign endings, contracts, diplomacy and the council are done; Codex, item text and rarer screens mostly are not) | 8718 | 19308 | 45 % |
 
-Done: every menu, the pop-ups at the start of a campaign, the tutorials and tips, the ship, ground and colony screens, events, dialogue, villages, travellers, meetings between armies and the campaign endings. Still mostly English: contracts, diplomacy, the galaxy map, recruit life stories and the Codex. A few words, such as recruit trait names, "Labs and bridge", and the headline and statistics labels on the campaign ending screen, are written straight into the game code, so no language file can change them.
+Done: every menu, the pop-ups at the start of a campaign, the tutorials and tips, the ship, ground and colony screens, events, dialogue, villages, travellers, meetings between armies, the campaign endings, contracts, sponsored missions, diplomacy, allegiance, treaties, the council, the law and war news. Still mostly English: about 40 % of the galaxy and planet screens, recruit life stories, the names of local factions and the Codex. A few words, such as recruit trait names, the advisors' posts in the council chamber, "Labs and bridge", and the headline and statistics labels on the campaign ending screen, are written straight into the game code, so no language file can change them.
 
 ## Voices
 

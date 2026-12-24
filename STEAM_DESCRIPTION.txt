@@ -18,7 +18,7 @@ It is only a starting point. If this is your language, please pick it up and mak
 [list]
 [*][b]A language menu[/b] that opens at the main menu, and a [b]Language[/b] button to change it later.
 [*][b]German, Spanish, French, Portuguese (Brazil), Russian and Chinese (Simplified):[/b] the game's own translation with missing lines filled in, plus Dropnaut and radio voices.
-[*][b]Turkish, Polish and Czech (in progress):[/b] about 52% of the text. All menus, new campaign and its opening pop-ups, tutorials, tips, settings, controls, building names, the ship, ground and colony screens, events, dialogue, campaign endings, and all Dropnaut and radio lines with voices. Contracts, diplomacy, much of the galaxy map and the Codex are still mostly English.
+[*][b]Turkish, Polish and Czech (in progress):[/b] about 58% of the text. All menus, new campaign and its opening pop-ups, tutorials, tips, settings, controls, building names, the ship, ground and colony screens, events, dialogue, campaign endings, contracts, diplomacy, the council, war news, and all Dropnaut and radio lines with voices. Part of the galaxy map, recruit life stories and the Codex are still mostly English.
 [*][b]Your choice is remembered.[/b] You can switch the voices off and keep the text.
 [/list]
 

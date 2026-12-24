@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 0.1.7
+
+- Turkish, Polish and Czech: 15,464 lines each, up from 13,740 (about 58 % of the game). New: contracts and their missions, sponsored operations, distress calls, the jobs board, diplomacy and talks, treaties, allegiance and fiefs, the council and its decisions, police and bribes, landing clearance, armies, war news, war targets, local wars, faction descriptions and occupied cities.
+- Turkish: the council is now called Konsey everywhere.
+
 ## 0.1.6
 
 - Turkish, Polish and Czech: 13,740 lines each, up from 11,728 (about 52 % of the game). New: events and their decision cards, the Feed, refugees, flares and meteors, talks with settlers, envoys and villagers, travellers and their trades, places on the ground map, meetings between armies, tributaries, and the campaign endings.
