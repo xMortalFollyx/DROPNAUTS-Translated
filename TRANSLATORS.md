@@ -11,7 +11,7 @@ It is only a starting point. The translations are machine-made, and a native spe
 3. Change the text on the right side of each line. Leave anything in `{curly brackets}` and any `<tags>` as they are. Lines starting with `"//` are notes.
 4. Open a pull request or an issue, or publish your own version.
 
-**Most help needed:** Turkish, Polish and Czech, which are about 44 % done. The German, Spanish, French, Portuguese, Russian and Chinese files are short because the game already translates nearly everything else.
+**Most help needed:** Turkish, Polish and Czech, which are about 52 % done. The German, Spanish, French, Portuguese, Russian and Chinese files are short because the game already translates nearly everything else.
 
 **Your language isn't there?** You can add it too. [FOR-DEVELOPERS.md](FOR-DEVELOPERS.md) explains the files and the wording rules, and the comments in `main.js` show where the language menu gets its list.
 

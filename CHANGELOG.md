@@ -2,6 +2,11 @@
 
 Newest first.
 
+## 0.1.6
+
+- Turkish, Polish and Czech: 13,740 lines each, up from 11,728 (about 52 % of the game). New: events and their decision cards, the Feed, refugees, flares and meteors, talks with settlers, envoys and villagers, travellers and their trades, places on the ground map, meetings between armies, tributaries, and the campaign endings.
+- The on-screen text of every enemy and militia shout is now translated. Their voices stay English.
+
 ## 0.1.5
 
 - Turkish, Polish and Czech: 11,728 lines each, up from 7,116 (about 44 % of the game). New: the ground screen, the ship, craft, research and recruiting panels, the vehicle deck, and the colony panels with their reports, raids, sieges, occupation and governor messages.

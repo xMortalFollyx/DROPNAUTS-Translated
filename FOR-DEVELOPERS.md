@@ -28,7 +28,7 @@ Checked against game build `0.1.0+20261223.0142.2f8a060a`.
 
 - The first value is your 8-character hash of the English source, copied from the build named above. If the English has changed since, your loader falls back to English, as it does now.
 - **de, es, fr, pt-BR, ru, zh-Hans:** the file holds only the rows your own translation lacks. Merge them in.
-- **tr, pl, cs:** new languages, 11,726 rows each. Merge them as new locale chunks and register the language.
+- **tr, pl, cs:** new languages, 13,738 rows each. Merge them as new locale chunks and register the language.
 - Plural forms follow `Intl.PluralRules`: Turkish `one, other`; Polish and Czech `one, few, many, other`.
 - `set.gameplay.language.desc` is left out, because the mod's version of it talks about the mod.
 

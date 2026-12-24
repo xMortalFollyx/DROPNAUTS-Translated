@@ -17,7 +17,7 @@ I made this mod because I want to help everyone who loves DROPNAUTS, whatever la
 | Language | Text | Dropnaut and radio voices |
 |---|---|---|
 | German, Spanish, French, Portuguese (Brazil), Russian, Chinese (Simplified) | The game's own translation, plus the lines it was missing | Yes |
-| Turkish, Polish, Czech | About 44 % of all lines. Every menu, new campaign and its opening pop-ups, tutorials, tips, settings, controls, achievements, building names, the ship, research, recruiting, ground and colony screens, much of the map screens, and all Dropnaut and radio lines. Events, dialogue, contracts and the Codex are still mostly English. | Yes |
+| Turkish, Polish, Czech | About 52 % of all lines. Every menu, new campaign and its opening pop-ups, tutorials, tips, settings, controls, achievements, building names, the ship, research, recruiting, ground and colony screens, much of the map screens, events, dialogue, villages, campaign endings, and all spoken lines on screen. Contracts, diplomacy, much of the galaxy map and the Codex are still mostly English. | Yes |
 
 Details are in [COVERAGE.md](COVERAGE.md).
 

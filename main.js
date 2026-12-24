@@ -44,9 +44,9 @@ const LANGUAGES = [
   { code: 'pt-BR',   name: 'Português (Brasil)',  english: 'Portuguese (Brazil)',  text: 99,  official: true,  voice: true },
   { code: 'ru',      name: 'Русский',             english: 'Russian',              text: 99,  official: true,  voice: true },
   { code: 'zh-Hans', name: '简体中文',             english: 'Chinese (Simplified)', text: 99,  official: true,  voice: true },
-  { code: 'tr',      name: 'Türkçe',              english: 'Turkish',              text: 44,  official: false, voice: true },
-  { code: 'pl',      name: 'Polski',              english: 'Polish',               text: 44,  official: false, voice: true },
-  { code: 'cs',      name: 'Čeština',             english: 'Czech',                text: 44,  official: false, voice: true },
+  { code: 'tr',      name: 'Türkçe',              english: 'Turkish',              text: 52,  official: false, voice: true },
+  { code: 'pl',      name: 'Polski',              english: 'Polish',               text: 52,  official: false, voice: true },
+  { code: 'cs',      name: 'Čeština',             english: 'Czech',                text: 52,  official: false, voice: true },
 ];
 
 // The picker's own words. They live here, not in i18n/, because the picker must be able to
@@ -56,16 +56,16 @@ const LANGUAGES = [
 //   voices          the voice switch
 //   close, menu     the close button, and the button in the main menu
 const WORDS = {
-  en:        { title: 'Choose your language', sub: 'You can change this at any time from the main menu.', starter: 'Part done: menus, tutorials, ship, ground, colonies and radio, the rest is English', voices: 'Dropnaut and radio voices in this language', close: 'Continue', menu: 'Language' },
+  en:        { title: 'Choose your language', sub: 'You can change this at any time from the main menu.', starter: 'Part done: menus, tutorials, ship, ground, colonies, events and dialogue, the rest is English', voices: 'Dropnaut and radio voices in this language', close: 'Continue', menu: 'Language' },
   de:        { title: 'Wähle deine Sprache', sub: 'Du kannst das jederzeit im Hauptmenü ändern.', starter: '', voices: 'Stimmen der Dropnauts und des Funks in dieser Sprache', close: 'Weiter', menu: 'Sprache' },
   es:        { title: 'Elige tu idioma', sub: 'Puedes cambiarlo cuando quieras en el menú principal.', starter: '', voices: 'Voces de los Dropnauts y de la radio en este idioma', close: 'Continuar', menu: 'Idioma' },
   fr:        { title: 'Choisissez votre langue', sub: 'Vous pouvez la changer à tout moment dans le menu principal.', starter: '', voices: 'Voix des Dropnauts et de la radio dans cette langue', close: 'Continuer', menu: 'Langue' },
   'pt-BR':   { title: 'Escolha seu idioma', sub: 'Você pode mudar isso a qualquer momento no menu principal.', starter: '', voices: 'Vozes dos Dropnauts e do rádio neste idioma', close: 'Continuar', menu: 'Idioma' },
   ru:        { title: 'Выберите язык', sub: 'Его можно сменить в любой момент в главном меню.', starter: '', voices: 'Голоса дропнавтов и радио на этом языке', close: 'Продолжить', menu: 'Язык' },
   'zh-Hans': { title: '选择语言', sub: '你可以随时在主菜单中更改。', starter: '', voices: '空降兵与无线电使用此语言配音', close: '继续', menu: '语言' },
-  tr:        { title: 'Dilinizi seçin', sub: 'Bunu ana menüden istediğiniz an değiştirebilirsiniz.', starter: 'Kısmen: menüler, eğitimler, gemi, yer, koloniler ve telsiz, gerisi İngilizce', voices: 'Dropnaut ve telsiz sesleri bu dilde', close: 'Devam', menu: 'Dil' },
-  pl:        { title: 'Wybierz język', sub: 'Możesz to zmienić w każdej chwili w menu głównym.', starter: 'Częściowo: menu, samouczki, statek, ziemia, kolonie i radio, reszta po angielsku', voices: 'Głosy Dropnautów i radia w tym języku', close: 'Dalej', menu: 'Język' },
-  cs:        { title: 'Vyberte jazyk', sub: 'Kdykoli ho můžete změnit v hlavní nabídce.', starter: 'Zčásti: nabídky, výuka, loď, bojiště, kolonie a vysílačka, zbytek anglicky', voices: 'Hlasy Dropnautů a vysílačky v tomto jazyce', close: 'Pokračovat', menu: 'Jazyk' },
+  tr:        { title: 'Dilinizi seçin', sub: 'Bunu ana menüden istediğiniz an değiştirebilirsiniz.', starter: 'Kısmen: menüler, eğitimler, gemi, yer, koloniler, olaylar ve konuşmalar, gerisi İngilizce', voices: 'Dropnaut ve telsiz sesleri bu dilde', close: 'Devam', menu: 'Dil' },
+  pl:        { title: 'Wybierz język', sub: 'Możesz to zmienić w każdej chwili w menu głównym.', starter: 'Częściowo: menu, samouczki, statek, ziemia, kolonie, wydarzenia i rozmowy, reszta po angielsku', voices: 'Głosy Dropnautów i radia w tym języku', close: 'Dalej', menu: 'Język' },
+  cs:        { title: 'Vyberte jazyk', sub: 'Kdykoli ho můžete změnit v hlavní nabídce.', starter: 'Zčásti: nabídky, výuka, loď, bojiště, kolonie, události a rozhovory, zbytek anglicky', voices: 'Hlasy Dropnautů a vysílačky v tomto jazyce', close: 'Pokračovat', menu: 'Jazyk' },
 };
 
 // -----------------------------------------------------------------------------
